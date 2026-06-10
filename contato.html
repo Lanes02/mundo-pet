@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo Pet — Contato</title>
+  <meta name="description" content="Fale com o Mundo Pet: endereço, telefone, e-mail e formulário de contato.">
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Logotipo do Mundo Pet" width="240">
+    <p><strong>Sua loja completa de produtos e serviços para pets</strong></p>
+    <nav>
+      <a href="index.html">Início</a> |
+      <a href="produtos.html">Produtos</a> |
+      <a href="servicos.html">Serviços</a> |
+      <a href="contato.html">Contato</a> |
+      <a href="ajuda.html">Ajuda</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <h1>Contato</h1>
+    <p>Fale com a gente para tirar dúvidas, fazer pedidos ou agendar serviços.</p>
+
+    <h2>Dados da loja</h2>
+    <ul>
+      <li><strong>Endereço:</strong> Av. Ipiranga, 6681 — Partenon, Porto Alegre/RS</li>
+      <li><strong>Telefone/WhatsApp:</strong> (51) 99999-0000</li>
+      <li><strong>E-mail:</strong> <a href="mailto:contato@mundopet.com.br">contato@mundopet.com.br</a></li>
+      <li><strong>Horário:</strong> segunda a sábado, das 9h às 19h</li>
+    </ul>
+
+    <h2>Envie uma mensagem</h2>
+    <form action="mailto:contato@mundopet.com.br" method="post" enctype="text/plain">
+      <p>
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" size="40">
+      </p>
+      <p>
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" size="40">
+      </p>
+      <p>
+        <label for="assunto">Assunto:</label><br>
+        <select id="assunto" name="assunto">
+          <option>Dúvida sobre produtos</option>
+          <option>Agendamento de banho e tosa</option>
+          <option>Tele-busca</option>
+          <option>Outro</option>
+        </select>
+      </p>
+      <p>
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="5" cols="40"></textarea>
+      </p>
+      <p>
+        <input type="submit" value="Enviar mensagem">
+        <input type="reset" value="Limpar">
+      </p>
+    </form>
+    <p><small>Observação: nesta fase o envio do formulário usa o aplicativo de e-mail do navegador. As funcionalidades dinâmicas serão implementadas na Fase 2.</small></p>
+  </main>
+
+  <hr>
+  <footer>
+    <h3>Mundo Pet</h3>
+    <p>Endereço: Av. Ipiranga, 6681 — Partenon, Porto Alegre/RS</p>
+    <p>Telefone/WhatsApp: (51) 99999-0000 &nbsp;|&nbsp; E-mail: contato@mundopet.com.br</p>
+    <p>Horário de atendimento: segunda a sábado, das 9h às 19h.</p>
+    <nav>
+      <a href="index.html">Início</a> |
+      <a href="produtos.html">Produtos</a> |
+      <a href="servicos.html">Serviços</a> |
+      <a href="contato.html">Contato</a> |
+      <a href="ajuda.html">Ajuda</a>
+    </nav>
+    <p><small>
+      Site desenvolvido por <strong>Willian Lanes</strong> — Projeto da disciplina
+      Fundamentos de Sistemas Web, PUCRS Online, 2026.
+      Conteúdo fictício, elaborado para fins acadêmicos.
+    </small></p>
+  </footer>
+
+</body>
+</html>
