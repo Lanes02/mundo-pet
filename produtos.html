@@ -4,112 +4,111 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mundo Pet — Produtos</title>
-  <meta name="description" content="Produtos do Mundo Pet por categoria: acessórios, rações não perecíveis e higiene e limpeza.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
 </head>
 <body>
-
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div id="barra-status" class="text-center py-1" role="status" aria-live="polite">Carregando horário…</div>
   <header>
-    <img src="logo.png" alt="Logotipo do Mundo Pet" width="240">
-    <p><strong>Sua loja completa de produtos e serviços para pets</strong></p>
-    <nav>
-      <a href="index.html">Início</a> |
-      <a href="produtos.html">Produtos</a> |
-      <a href="servicos.html">Serviços</a> |
-      <a href="contato.html">Contato</a> |
-      <a href="ajuda.html">Ajuda</a>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-mundopet navbar-marca" aria-label="Menu principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html"><img src="logo.png" alt="Logotipo do Mundo Pet" width="120"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu de navegação"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link " href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link active" href="produtos.html">Produtos</a></li>
+            <li class="nav-item"><a class="nav-link " href="servicos.html">Serviços</a></li>
+            <li class="nav-item"><a class="nav-link " href="cadastro.html">Cadastro</a></li>
+            <li class="nav-item"><a class="nav-link " href="agendamento.html">Agendamento</a></li>
+            <li class="nav-item"><a class="nav-link " href="contato.html">Contato</a></li>
+            <li class="nav-item"><a class="nav-link " href="ajuda.html">Ajuda</a></li>
+          </ul>
+        </div>
+      </div>
     </nav>
   </header>
-  <hr>
-
-  <main>
-    <h1>Produtos</h1>
-    <p>Conheça nossos produtos organizados em três categorias. Os valores e descrições são exibidos abaixo.</p>
-
-    <!-- Categoria 1 -->
-    <section>
-      <h2>1. Acessórios</h2>
-      <table border="1" cellpadding="12" cellspacing="0">
-        <tr>
-          <td align="center" width="50%">
-            <img src="acessorios-caminha.jpg" alt="Caminha Pet Soft" width="240"><br>
-            <h3>Caminha Pet Soft</h3>
-            <p>Cama acolchoada, base antiderrapante e capa lavável. Tamanho M, ideal para cães e gatos de pequeno e médio porte.</p>
-            <p><strong>Valor: R$ 129,90</strong></p>
-          </td>
-          <td align="center" width="50%">
-            <img src="acessorios-brinquedo.jpg" alt="Brinquedo Mordedor" width="240"><br>
-            <h3>Brinquedo Mordedor</h3>
-            <p>Brinquedo de borracha atóxica e resistente, que estimula a mastigação saudável e ajuda na higiene bucal.</p>
-            <p><strong>Valor: R$ 24,90</strong></p>
-          </td>
-        </tr>
-      </table>
-    </section>
-
-    <!-- Categoria 2 -->
-    <section>
-      <h2>2. Rações não perecíveis</h2>
-      <table border="1" cellpadding="12" cellspacing="0">
-        <tr>
-          <td align="center" width="50%">
-            <img src="racao-caes.jpg" alt="Ração Premium para Cães" width="240"><br>
-            <h3>Ração Premium para Cães</h3>
-            <p>Alimento seco para cães adultos, sabor frango, embalagem de 15 kg. Rica em proteínas e nutrientes essenciais.</p>
-            <p><strong>Valor: R$ 189,90</strong></p>
-          </td>
-          <td align="center" width="50%">
-            <img src="racao-gatos.jpg" alt="Ração para Gatos Filhotes" width="240"><br>
-            <h3>Ração para Gatos Filhotes</h3>
-            <p>Alimento seco para gatos filhotes, sabor salmão, embalagem de 3 kg. Com taurina e ômega 3 para o desenvolvimento saudável.</p>
-            <p><strong>Valor: R$ 69,90</strong></p>
-          </td>
-        </tr>
-      </table>
-    </section>
-
-    <!-- Categoria 3 -->
-    <section>
-      <h2>3. Higiene e limpeza</h2>
-      <table border="1" cellpadding="12" cellspacing="0">
-        <tr>
-          <td align="center" width="50%">
-            <img src="higiene-tapete.jpg" alt="Tapete Higiênico" width="240"><br>
-            <h3>Tapete Higiênico</h3>
-            <p>Pacote com 30 unidades, alta absorção e controle de odores. Praticidade para o treinamento e a higiene do pet.</p>
-            <p><strong>Valor: R$ 49,90</strong></p>
-          </td>
-          <td align="center" width="50%">
-            <img src="higiene-fraldas.jpg" alt="Fraldas Pet" width="240"><br>
-            <h3>Fraldas Pet</h3>
-            <p>Fraldas descartáveis tamanho M, pacote com 8 unidades, com ajuste confortável e proteção contra vazamentos.</p>
-            <p><strong>Valor: R$ 39,90</strong></p>
-          </td>
-        </tr>
-      </table>
-    </section>
-
-    <p><a href="servicos.html">Conheça também os nossos serviços &raquo;</a></p>
-  </main>
-
-  <hr>
-  <footer>
-    <h3>Mundo Pet</h3>
-    <p>Endereço: Av. Ipiranga, 6681 — Partenon, Porto Alegre/RS</p>
-    <p>Telefone/WhatsApp: (51) 99999-0000 &nbsp;|&nbsp; E-mail: contato@mundopet.com.br</p>
-    <p>Horário de atendimento: segunda a sábado, das 9h às 19h.</p>
-    <nav>
-      <a href="index.html">Início</a> |
-      <a href="produtos.html">Produtos</a> |
-      <a href="servicos.html">Serviços</a> |
-      <a href="contato.html">Contato</a> |
-      <a href="ajuda.html">Ajuda</a>
-    </nav>
-    <p><small>
-      Site desenvolvido por <strong>Willian Lanes</strong> — Projeto da disciplina
-      Fundamentos de Sistemas Web, PUCRS Online, 2026.
-      Conteúdo fictício, elaborado para fins acadêmicos.
-    </small></p>
+  <main id="conteudo" class="container my-4">
+<h1 class="text-mundopet mb-3">Produtos</h1>
+<p>Conheça nossos produtos organizados em três categorias.</p>
+<section class="mb-4"><h2 class="h4 text-mundopet">1. Acessórios</h2><div class="row g-3">
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-produto h-100 shadow-sm">
+          <img src="acessorios-caminha.jpg" class="card-img-top" alt="Caminha Pet Soft, cama acolchoada tamanho M">
+          <div class="card-body">
+            <h3 class="h5 card-title">Caminha Pet Soft</h3>
+            <p class="card-text small">Cama acolchoada, base antiderrapante e capa lavável. Tamanho M.</p>
+            <p class="preco mb-0">R$ 129,90</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-produto h-100 shadow-sm">
+          <img src="acessorios-brinquedo.jpg" class="card-img-top" alt="Brinquedo mordedor de borracha atóxica">
+          <div class="card-body">
+            <h3 class="h5 card-title">Brinquedo Mordedor</h3>
+            <p class="card-text small">Borracha atóxica e resistente; estimula a mastigação saudável.</p>
+            <p class="preco mb-0">R$ 24,90</p>
+          </div>
+        </div>
+      </div>
+</div></section>
+<section class="mb-4"><h2 class="h4 text-mundopet">2. Rações não perecíveis</h2><div class="row g-3">
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-produto h-100 shadow-sm">
+          <img src="racao-caes.jpg" class="card-img-top" alt="Ração premium para cães adultos, sabor frango, 15 kg">
+          <div class="card-body">
+            <h3 class="h5 card-title">Ração Premium para Cães</h3>
+            <p class="card-text small">Cães adultos, sabor frango, 15 kg. Rica em proteínas.</p>
+            <p class="preco mb-0">R$ 189,90</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-produto h-100 shadow-sm">
+          <img src="racao-gatos.jpg" class="card-img-top" alt="Ração para gatos filhotes, sabor salmão, 3 kg">
+          <div class="card-body">
+            <h3 class="h5 card-title">Ração para Gatos Filhotes</h3>
+            <p class="card-text small">Gatos filhotes, sabor salmão, 3 kg. Com taurina e ômega 3.</p>
+            <p class="preco mb-0">R$ 69,90</p>
+          </div>
+        </div>
+      </div>
+</div></section>
+<section class="mb-4"><h2 class="h4 text-mundopet">3. Higiene e limpeza</h2><div class="row g-3">
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-produto h-100 shadow-sm">
+          <img src="higiene-tapete.jpg" class="card-img-top" alt="Tapete higiênico, pacote com 30 unidades">
+          <div class="card-body">
+            <h3 class="h5 card-title">Tapete Higiênico</h3>
+            <p class="card-text small">Pacote com 30 unidades, alta absorção e controle de odores.</p>
+            <p class="preco mb-0">R$ 49,90</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-produto h-100 shadow-sm">
+          <img src="higiene-fraldas.jpg" class="card-img-top" alt="Fraldas pet tamanho M, pacote com 8 unidades">
+          <div class="card-body">
+            <h3 class="h5 card-title">Fraldas Pet</h3>
+            <p class="card-text small">Descartáveis, tamanho M, 8 unidades, com ajuste confortável.</p>
+            <p class="preco mb-0">R$ 39,90</p>
+          </div>
+        </div>
+      </div>
+</div></section>
+</main>
+  <footer class="rodape py-4 mt-4">
+    <div class="container">
+      <h2 class="h5">Mundo Pet</h2>
+      <p class="mb-1">Endereço: Av. Ipiranga, 6681 — Partenon, Porto Alegre/RS</p>
+      <p class="mb-1">Telefone/WhatsApp: (51) 99999-0000 | E-mail: contato@mundopet.com.br</p>
+      <p class="mb-1">Horário: segunda a sábado, das 9h às 19h.</p>
+      <p class="mb-0"><small>Site desenvolvido por <strong>Willian Lanes</strong> — Fundamentos de Sistemas Web, PUCRS Online, <span id="ano">2026</span>. Conteúdo fictício, para fins acadêmicos.</small></p>
+    </div>
   </footer>
-
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

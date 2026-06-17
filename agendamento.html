@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo Pet — Agendamento</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div id="barra-status" class="text-center py-1" role="status" aria-live="polite">Carregando horário…</div>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-mundopet navbar-marca" aria-label="Menu principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html"><img src="logo.png" alt="Logotipo do Mundo Pet" width="120"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu de navegação"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link " href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link " href="produtos.html">Produtos</a></li>
+            <li class="nav-item"><a class="nav-link " href="servicos.html">Serviços</a></li>
+            <li class="nav-item"><a class="nav-link " href="cadastro.html">Cadastro</a></li>
+            <li class="nav-item"><a class="nav-link active" href="agendamento.html">Agendamento</a></li>
+            <li class="nav-item"><a class="nav-link " href="contato.html">Contato</a></li>
+            <li class="nav-item"><a class="nav-link " href="ajuda.html">Ajuda</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="conteudo" class="container my-4">
+<h1 class="text-mundopet mb-3">Agendamento de Banho e Tosa</h1>
+<p>Escolha o serviço, o método de atendimento e a data/horário desejados.</p>
+<form id="form-agendamento" class="row g-3 needs-validation" novalidate aria-describedby="msg-agendamento">
+  <fieldset class="col-md-6 border rounded p-3">
+    <legend class="h6 text-mundopet">Serviço *</legend>
+    <div class="form-check">
+      <input class="form-check-input" type="radio" name="servico" id="serv_banho" value="Banho e Tosa (R$ 59,90)" required checked>
+      <label class="form-check-label" for="serv_banho">Banho e Tosa — R$ 59,90</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input" type="radio" name="servico" id="serv_tele" value="Banho e Tosa com tele-busca (R$ 89,90)">
+      <label class="form-check-label" for="serv_tele">Banho e Tosa com tele-busca — R$ 89,90</label>
+    </div>
+  </fieldset>
+
+  <fieldset class="col-md-6 border rounded p-3">
+    <legend class="h6 text-mundopet">Método *</legend>
+    <div class="form-check">
+      <input class="form-check-input" type="radio" name="metodo" id="met_local" value="entrega no local" required checked>
+      <label class="form-check-label" for="met_local">Levar o pet na loja</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input" type="radio" name="metodo" id="met_tele" value="tele-busca">
+      <label class="form-check-label" for="met_tele">Tele-busca (buscar e entregar em casa)</label>
+    </div>
+    <div id="bloco-endereco" class="mt-2" style="display:none;">
+      <label for="end_coleta" class="form-label">Endereço para coleta</label>
+      <input type="text" class="form-control" id="end_coleta" name="end_coleta" placeholder="Rua, número, bairro">
+    </div>
+  </fieldset>
+
+  <div class="col-md-4">
+    <label for="data" class="form-label">Data *</label>
+    <input type="date" class="form-control" id="data" name="data" required>
+    <div class="invalid-feedback">Escolha uma data.</div>
+  </div>
+  <div class="col-md-4">
+    <label for="hora" class="form-label">Horário *</label>
+    <input type="time" class="form-control" id="hora" name="hora" min="09:00" max="19:00" required>
+    <div class="invalid-feedback">Escolha um horário.</div>
+  </div>
+  <div class="col-md-4">
+    <label for="obs" class="form-label">Observações</label>
+    <input type="text" class="form-control" id="obs" name="obs" placeholder="Ex.: pet agitado">
+  </div>
+
+  <div class="col-12">
+    <button type="submit" class="btn btn-mundopet">Confirmar agendamento</button>
+    <button type="reset" class="btn btn-outline-secondary">Limpar</button>
+  </div>
+  <div id="msg-agendamento" tabindex="-1" role="alert" aria-live="assertive"></div>
+</form>
+</main>
+  <footer class="rodape py-4 mt-4">
+    <div class="container">
+      <h2 class="h5">Mundo Pet</h2>
+      <p class="mb-1">Endereço: Av. Ipiranga, 6681 — Partenon, Porto Alegre/RS</p>
+      <p class="mb-1">Telefone/WhatsApp: (51) 99999-0000 | E-mail: contato@mundopet.com.br</p>
+      <p class="mb-1">Horário: segunda a sábado, das 9h às 19h.</p>
+      <p class="mb-0"><small>Site desenvolvido por <strong>Willian Lanes</strong> — Fundamentos de Sistemas Web, PUCRS Online, <span id="ano">2026</span>. Conteúdo fictício, para fins acadêmicos.</small></p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,33 +1,38 @@
-# Mundo Pet — Sistema Web (Fase 1)
+# Mundo Pet — Sistema Web (Fase 2)
 
-Front-end de um sistema web para o petshop **Mundo Pet**, desenvolvido na **Fase 1**
-do projeto da disciplina **Fundamentos de Sistemas Web** (PUCRS Online).
+Front-end do petshop **Mundo Pet**, evoluído na **Fase 2** da disciplina
+**Fundamentos de Sistemas Web** (PUCRS Online). Em relação à Fase 1 (HTML puro),
+foram adicionados **CSS/Bootstrap**, **JavaScript**, formulários e acessibilidade.
 
-Nesta fase o site é construído **apenas com HTML** (sem CSS, Bootstrap ou JavaScript),
-com foco em estrutura e conteúdo. Estilo e interatividade serão adicionados na Fase 2.
-
-## Páginas
-- `index.html` — Início (apresentação, banner, destaques)
-- `produtos.html` — Catálogo: 3 categorias com 2 produtos cada (foto, descrição, valor)
-- `servicos.html` — Banho e tosa, com e sem tele-busca (descrição, valor)
-- `contato.html` — Dados da loja e formulário de contato
-- `ajuda.html` — Descrição das funcionalidades do site
+## Como executar
+Abra `index.html` em um navegador (o Bootstrap é carregado via CDN).
 
 ## Estrutura
-- **Cabeçalho (header):** logotipo, nome/lema do petshop e menu de navegação (em todas as páginas)
-- **Corpo (body):** conteúdo específico de cada página
-- **Rodapé (footer):** contato, autoria e navegação (em todas as páginas)
+- `index.html` — Início (carrossel Bootstrap, cards, barra de status dinâmica)
+- `produtos.html` — catálogo em cards (3 categorias × 2 produtos)
+- `servicos.html` — banho e tosa (com/sem tele-busca)
+- `cadastro.html` — formulário de cliente e pet (validação JS)
+- `agendamento.html` — serviço + método + calendário (validação JS)
+- `contato.html` — dados e formulário de contato
+- `ajuda.html` — descrição das funcionalidades
+- `style.css` — estilos próprios (complementam o Bootstrap)
+- `script.js` — JavaScript (funções temporais e validações)
+- `images/` — imagens do site
 
-## Categorias de produtos
-1. Acessórios — Caminha Pet Soft; Brinquedo Mordedor
-2. Rações não perecíveis — Ração Premium Cães; Ração Gatos Filhotes
-3. Higiene e limpeza — Tapete Higiênico; Fraldas Pet
+## Recursos da Fase 2
+- **CSS/Bootstrap** (navbar responsiva, carrossel, cards, grid).
+- **JavaScript:** relógio/saudação/status aberto-fechado (funções temporais),
+  validação de formulários, agendamento com data futura e endereço condicional.
+- **Formulários:** cadastro de cliente e pet; agendamento de banho e tosa.
+- **Acessibilidade:** `alt` em imagens, `lang`, `label`/`aria-label`,
+  link "pular para o conteúdo" e foco visível.
 
-## Como executar localmente
-Abra o arquivo `index.html` em qualquer navegador.
-
-## Publicação
-Hospedado via **GitHub Pages**. Consulte o arquivo de ajuda (`ajuda.html`).
+## Ajustes realizados (Fase 1 → Fase 2)
+- Migração das tabelas de produtos para **cards** responsivos do Bootstrap.
+- Navbar responsiva substituindo o menu de texto simples.
+- Inclusão de carrossel, barra de status e do ano dinâmico no rodapé.
+- Novas páginas de **cadastro** e **agendamento** com validação.
+- Reforço de acessibilidade em todas as páginas.
 
 ## Autor
 Willian Lanes — PUCRS Online, 2026. Conteúdo fictício, para fins acadêmicos.
